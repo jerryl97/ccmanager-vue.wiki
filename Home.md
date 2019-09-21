@@ -4,10 +4,10 @@
 ccmanager is an application that store and manage cash, credit and debit card. There is a functionality that makes this application stand out than the rest of other applications which is the recommendation system. The recommendation system will be affected by the numbers of promotion and the requirements of it. This application is offline thus the user must key in the promotion manually.
 
 ## Framework that is currently being used to develop the application:
-* Vue.js
-* Nanosql
-* Apache Cordova Framework
-* Vant Framework
+* Vue.js - JavaScript Framework
+* LocalForage(IndexedDB) - Storage Solution
+* Apache Cordova Framework - Hybrid Mobile Application Framework
+* Vant Framework - UI Framework
 
 ## Intended Audience
 * Users
