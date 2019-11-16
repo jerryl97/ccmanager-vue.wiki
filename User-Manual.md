@@ -35,23 +35,46 @@ Here, you will find user manual for our application where you can learn how to a
 ![Toggle/Change PIN Code Protection](https://i.postimg.cc/FHHC8BpS/Credit-Card-Smart-Manager-User-Manual-page-0004.jpg)
 ### Create new custom account group
 ![Create new custom account group](https://i.postimg.cc/htZZB1Z5/Credit-Card-Smart-Manager-User-Manual-page-0005.jpg)
+![Created Custom Account Display](https://i.postimg.cc/5yWkr9K9/Credit-Card-Smart-Manager-User-Manual-page-0006.jpg)
 ### Create a new cash account
+![Create a new cash account](https://i.postimg.cc/Pf17wZNC/Credit-Card-Smart-Manager-User-Manual-page-0007.jpg)
 ### Create a new debit/credit card account
+![Create a new debit card or credit card account](https://i.postimg.cc/ncZPYzQ0/Credit-Card-Smart-Manager-User-Manual-page-0008.jpg)
 ### Edit debit/credit card account
+![Edit credit card or debit card account](https://i.postimg.cc/hGJyPQHP/Credit-Card-Smart-Manager-User-Manual-page-0009.jpg)
 ### Delete debit/credit card account
+![Delete debit card or credit card account](https://i.postimg.cc/50Ls8d4h/Credit-Card-Smart-Manager-User-Manual-page-0010.jpg)
 ### Create custom reward/income/expense categories
+![Create custom reward/income/expense categories](https://i.postimg.cc/D0c5Yrb5/Credit-Card-Smart-Manager-User-Manual-page-0011.jpg)
 ### Create a promotion
+![Create a new promotion part 1](https://i.postimg.cc/q79mtMTc/Credit-Card-Smart-Manager-User-Manual-page-0012.jpg)
+![Create a new promotion part 2](https://i.postimg.cc/cCWXm96r/Credit-Card-Smart-Manager-User-Manual-page-0013.jpg)
 ### Edit a promotion
+![Edit a promotion](https://i.postimg.cc/wT6wRGSr/Credit-Card-Smart-Manager-User-Manual-page-0014.jpg)
 ### Delete a promotion
+![Delete a promotion](https://i.postimg.cc/sDwwYJzg/Credit-Card-Smart-Manager-User-Manual-page-0015.jpg)
 ### Create income/expense transaction
+![Create a new income or expense transaction](https://i.postimg.cc/y6hfdHr9/Credit-Card-Smart-Manager-User-Manual-page-0016.jpg)
 ### Create transfer transaction
+![Create a transfer transaction](https://i.postimg.cc/Gmtzqs3J/Credit-Card-Smart-Manager-User-Manual-page-0017.jpg)
 ### Recurring Transactions
+![Recurring Transactions](https://i.postimg.cc/CKf7VTqR/Credit-Card-Smart-Manager-User-Manual-page-0018.jpg)
 ### Create and delete Recurring Transactions
+![Create and delete Recurring Transactions](https://i.postimg.cc/dVf6XtLM/Credit-Card-Smart-Manager-User-Manual-page-0019.jpg)
 ### Recommending card
+![Recommendation or Suggestion Feature](https://i.postimg.cc/XJS8jHfQ/Credit-Card-Smart-Manager-User-Manual-page-0020.jpg)
 ### Pay credit card due amount
+![Pay Credit Card Due Amount](https://i.postimg.cc/prkYBPg6/Credit-Card-Smart-Manager-User-Manual-page-0021.jpg)
 ### Backup Data
+![Backup Data](https://i.postimg.cc/9XBp2BrY/Credit-Card-Smart-Manager-User-Manual-page-0022.jpg)
 ### Reset to default
+![Reset to default state](https://i.postimg.cc/XJfgpfx3/Credit-Card-Smart-Manager-User-Manual-page-0023.jpg)
 ### Import the data
+![Import data locally](https://i.postimg.cc/SNNGxz9F/Credit-Card-Smart-Manager-User-Manual-page-0024.jpg)
 ### Send Backup To Email
+![Send Backup to Email part 1](https://i.postimg.cc/FsWVdsbf/Credit-Card-Smart-Manager-User-Manual-page-0025.jpg)
+![Send Backup to Email part 2 Received Email](https://i.postimg.cc/nrnG7Xwm/Credit-Card-Smart-Manager-User-Manual-page-0026.jpg)
 ### Import Data From Google Drive
+![Import Data from Google Drive](https://i.postimg.cc/4xYbzkwW/Credit-Card-Smart-Manager-User-Manual-page-0027.jpg)
 ### Create and enabled budget
+![Create or Enable Monthly Budget](https://i.postimg.cc/bw40gCBp/Credit-Card-Smart-Manager-User-Manual-page-0028.jpg)
