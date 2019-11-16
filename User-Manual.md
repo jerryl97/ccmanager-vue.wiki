@@ -4,12 +4,11 @@
 Here, you will find user manual for our application where you can learn how to access and use all the functionalities we have implemented in the mobile application.
 
 ## Table of Content
-<ol>
-<li>[Welcome Page and Set New PIN Code](#welcome-page-and-set-new-pin-code)</li>
-<li>[Toggle/Change PIN Code Protection](#togglechange-pin-code-protection)</li>
-<li>[Create new custom account group](#create-new-custom-account-group)</li>
-<li>[Create a new cash account](#create-a-new-cash-account)</li>
-<li>[Create a new debit/credit card account](#create-a-new-debitcredit-card-account)</li>
+1. [Welcome Page and Set New PIN Code](#welcome-page-and-set-new-pin-code)
+2. [Toggle/Change PIN Code Protection](#togglechange-pin-code-protection)
+3. [Create new custom account group](#create-new-custom-account-group)
+4. [Create a new cash account](#create-a-new-cash-account)
+5. [Create a new debit/credit card account](#create-a-new-debitcredit-card-account)</li>
 <li>[Edit debit/credit card account](#edit-debitcredit-card-account)</li>
 <li>[Delete debit/credit card account](#delete-debitcredit-card-account)</li>
 <li>[Create custom reward/income/expense categories](#create-custom-rewardincomeexpense-categories)</li>
